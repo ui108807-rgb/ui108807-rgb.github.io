@@ -4,6 +4,7 @@ import { site } from '../data/site';
 import { projects } from '../data/projects';
 import { Reveal, SectionLabel, Tag } from '../components/ui';
 import ProjectCard from '../components/ProjectCard';
+import profileImg from '../assets/profile.png';
 
 // 10x5 pixel pattern encoding "AX" motif in Forest & Cream
 const PIXEL_PATTERN = [
@@ -21,7 +22,7 @@ const HERO_KPIS = [
   ['+1,200%', 'GTM·픽셀 이벤트 신청 증가'],
 ];
 
-const MARQUEE_ITEMS = [
+const TECH_STRIP_ITEMS = [
   'PYTHON',
   'JAVA',
   'LANGCHAIN',
@@ -43,16 +44,25 @@ export default function Hero() {
         <div className="hero-grid">
           <Reveal className="hero-copy">
             <div>
-              <div className="hero-status">
-                <span className="pixel-dot" aria-hidden="true" />
-                {site.role}
+              <div className="hero-top-row">
+                <div className="hero-status">
+                  <span className="pixel-dot" aria-hidden="true" />
+                  {site.role}
+                </div>
+                <div className="hero-portrait">
+                  <img src={profileImg} alt="이우성 프로필 사진" />
+                </div>
               </div>
               <div className="hero-name-block">
                 <h1 className="hero-name-en">{site.nameEn}</h1>
                 <span className="hero-name-ko">{site.nameKo}</span>
               </div>
               <p className="hero-description">{site.headline}</p>
-              <p className="hero-sub">{site.subheadline}</p>
+              <p className="hero-sub">
+                현업 마케팅팀에서 직접 부딪힌 비효율과 데이터 단절을
+                <br className="desktop-br" /> AI 파이프라인(RAG · sLLM)과 워크플로우 자동화
+                <br className="desktop-br" /> (n8n · FastAPI · Docker)로 해결해 왔습니다.
+              </p>
               <div className="tags" aria-label="주요 기술 키워드">
                 {site.keywords.map((kw, index) => (
                   <Tag key={kw} accent={index === 0 || index === 3}>
@@ -72,10 +82,6 @@ export default function Hero() {
           </Reveal>
 
           <Reveal className="hero-board" delay={0.08}>
-            <div className="hero-board-header">
-              <span>// AX IMPACT MATRIX</span>
-              <span>HACKERS · MARKETING AX</span>
-            </div>
             <div className="pixel-matrix" aria-hidden="true">
               {PIXEL_PATTERN.map((state, idx) => (
                 <div
@@ -99,10 +105,10 @@ export default function Hero() {
           </Reveal>
         </div>
 
-        <div className="marquee-strip" aria-hidden="true">
+        <div className="marquee-strip" aria-label="주요 기술 스택">
           <div className="marquee-track">
-            {[...MARQUEE_ITEMS, ...MARQUEE_ITEMS].map((item, i) => (
-              <span key={i}>■ {item}</span>
+            {TECH_STRIP_ITEMS.map((item) => (
+              <span key={item}>■ {item}</span>
             ))}
           </div>
         </div>
