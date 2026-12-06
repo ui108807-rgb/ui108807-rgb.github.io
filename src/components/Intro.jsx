@@ -37,7 +37,6 @@ export default function Intro({ children }) {
               >
                 <img src={profileImg} alt="이우성 프로필 사진" />
               </motion.div>
-              <div className="intro-kicker">AX PORTFOLIO // 2026</div>
               <motion.h1
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -57,14 +56,6 @@ export default function Intro({ children }) {
                 <i aria-hidden="true">→</i>
                 <span>AX VALUE</span>
               </motion.div>
-              <motion.p
-                className="intro-tagline"
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.45, delay: 0.24 }}
-              >
-                AX TRANSFORMATION FOR REAL BUSINESS VALUE
-              </motion.p>
               <motion.div
                 className="intro-bar"
                 initial={{ scaleX: 0 }}
@@ -73,7 +64,7 @@ export default function Intro({ children }) {
               />
             </div>
             <button type="button" className="intro-skip" onClick={() => setVisible(false)}>
-              SKIP ↗
+              다음 ↗
             </button>
           </motion.div>
         )}
