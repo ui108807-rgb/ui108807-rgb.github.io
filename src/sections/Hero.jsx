@@ -5,7 +5,7 @@ import { projects } from '../data/projects';
 import { Reveal, SectionLabel, Tag } from '../components/ui';
 import ProjectCard from '../components/ProjectCard';
 
-// 10x5 pixel pattern encoding "AX" motif in #68F12B
+// 10x5 pixel pattern encoding "AX" motif in Forest & Cream
 const PIXEL_PATTERN = [
   0, 1, 1, 0, 0, 1, 0, 0, 1, 0,
   1, 0, 0, 1, 0, 0, 1, 1, 0, 0,

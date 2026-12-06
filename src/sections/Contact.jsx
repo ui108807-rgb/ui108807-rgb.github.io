@@ -26,7 +26,7 @@ export default function Contact() {
       <div className="contact-grid">
         <Reveal className="contact-intro">
           <div>
-            <span className="tag accent">AVAILABLE FOR AX ROLES</span>
+            <span className="tag" style={{ background: '#F3EBDD', color: '#1B2820' }}>AVAILABLE FOR AX ROLES</span>
             <h1>
               LET&apos;S BUILD <span>AX VALUE</span>
             </h1>
