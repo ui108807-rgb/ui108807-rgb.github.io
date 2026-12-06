@@ -21,6 +21,15 @@ export const pillars = [
 
 export const careerExperiences = [
   {
+    period: 'SKT 에이전트 온톨로지 맵 프로젝트',
+    title: 'AI 에이전트 중복·재사용 온톨로지 맵 서비스 PM',
+    role: 'PM · 기획 · 요구사항 정의 · 온톨로지/서비스 흐름 설계 · WBS/Jira',
+    summary:
+      '사내 ‘1인 1 에이전트’ 추진으로 늘어난 에이전트의 중복 파악과 재사용·운영 의사결정을 지원하는 서비스 총괄 기획. Omni 자연어 질문부터 임베딩 유사 후보 검색, Neo4j 온톨로지 기반 비교 화면·협업 요청 흐름을 설계하고, React·Spring Boot·LangGraph·PostgreSQL·Neo4j·Kubernetes 개발 범위를 조율 및 Jira/WBS로 진척 관리.',
+    badge: 'PM · Neo4j · LangGraph · Spring Boot · React · K8s',
+    projectId: 'skt-agent-ontology',
+  },
+  {
     period: '해커스 교육그룹 · 마케팅팀',
     title: 'AX · 업무 자동화 시스템 구축',
     role: 'AI 파이프라인 · 데이터 자동화 설계 및 구현',
@@ -43,11 +52,26 @@ export const careerExperiences = [
 export const skillGroups = [
   {
     category: 'CORE & AI',
-    items: ['Python', 'JAVA', 'Langchain', 'RAG', 'sLLM Routing', 'Prompt & JSON Structuring'],
+    items: ['Python', 'JAVA', 'Langchain', 'LangGraph', 'RAG', 'sLLM Routing', 'Prompt & JSON Structuring'],
   },
   {
-    category: 'AUTOMATION & BACKEND',
-    items: ['FastAPI', 'n8n', 'Docker', 'Google Apps Script', 'SQL'],
+    category: 'SERVICE · DATA · INFRA',
+    items: [
+      'Spring Boot',
+      'FastAPI',
+      'React',
+      'n8n',
+      'PostgreSQL',
+      'Neo4j',
+      'Docker',
+      'Kubernetes',
+      'Google Apps Script',
+      'SQL',
+    ],
+  },
+  {
+    category: 'PM & PLANNING',
+    items: ['Service Planning', 'Requirements Spec', 'Ontology Modeling', 'Service Flow Design', 'WBS · Jira'],
   },
   {
     category: 'DATA & GROWTH TECH',

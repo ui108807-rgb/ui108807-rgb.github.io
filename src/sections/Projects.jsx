@@ -21,8 +21,8 @@ export default function Projects() {
             Selected <span>Projects</span>
           </h1>
           <p>
-            해커스 교육그룹 마케팅팀에서 수행한 AX·업무 자동화(3건) 및
-            데이터 기반 마케팅 최적화(3건) 프로젝트입니다.
+            SKT 에이전트 온톨로지 맵(PM)을 포함한 AI·AX 서비스 기획·구축(4건) 및
+            해커스 교육그룹 마케팅팀 데이터 기반 최적화(3건) 프로젝트입니다.
           </p>
         </div>
 

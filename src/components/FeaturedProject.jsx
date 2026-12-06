@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
+import { projects } from '../data/projects';
 import { Metric, Reveal, Tag } from './ui';
 import ProjectDiagram from './ProjectDiagram';
 
@@ -35,7 +36,7 @@ export default function FeaturedProject({ project: p }) {
         <div className="featured-visual">
           <div className="visual-heading">
             <span>{p.diagramHeading}</span>
-            <span>{p.order} / 06</span>
+            <span>{p.order} / {String(projects.length).padStart(2, '0')}</span>
           </div>
           <ProjectDiagram id={p.id} />
           <div className="visual-caption">{p.diagramCaption}</div>

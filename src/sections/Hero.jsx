@@ -25,14 +25,14 @@ const HERO_KPIS = [
 const TECH_STRIP_ITEMS = [
   'PYTHON',
   'JAVA',
-  'LANGCHAIN',
+  'LANGCHAIN · LANGGRAPH',
   'RAG',
-  'FASTAPI',
-  'N8N',
-  'DOCKER',
+  'NEO4J · POSTGRESQL',
+  'SPRING BOOT · REACT',
+  'FASTAPI · N8N',
+  'DOCKER · K8S',
   'BIGQUERY',
   'GTM · GEO',
-  'AX TRANSFORMATION',
 ];
 
 export default function Hero() {
@@ -99,7 +99,7 @@ export default function Hero() {
               ))}
             </div>
             <div className="hero-board-footer">
-              <span>06 VERIFIED PROJECTS</span>
+              <span>{String(projects.length).padStart(2, '0')} VERIFIED PROJECTS</span>
               <span>UI108807-RGB.GITHUB.IO</span>
             </div>
           </Reveal>
@@ -121,7 +121,7 @@ export default function Hero() {
             <h2 style={{ marginTop: 14 }}>Featured Work</h2>
           </div>
           <Link to="/projects" className="secondary-button">
-            전체 6개 프로젝트 보기 <ArrowRight size={16} />
+            전체 {projects.length}개 프로젝트 보기 <ArrowRight size={16} />
           </Link>
         </div>
         <div className="home-preview-grid">

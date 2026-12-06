@@ -5,6 +5,38 @@
 export default function ProjectDiagram({ id, compact = false }) {
   const height = compact ? 185 : 270;
 
+  if (id === 'skt-agent-ontology') {
+    return (
+      <svg viewBox="0 0 640 280" width="100%" height={height} role="img" aria-label="SKT 에이전트 온톨로지 맵 서비스 흐름 다이어그램">
+        <rect width="640" height="280" fill="#E6DCCB" />
+        <g stroke="#1B2820" strokeWidth="2">
+          <rect x="20" y="96" width="120" height="88" fill="#FAF6EE" />
+          <rect x="172" y="42" width="144" height="76" fill="#2F4A3A" />
+          <rect x="172" y="162" width="144" height="76" fill="#FAF6EE" />
+          <rect x="352" y="96" width="136" height="88" fill="#2F4A3A" />
+          <rect x="520" y="96" width="100" height="88" fill="#1B2820" />
+          <polyline points="140,126 156,126 156,80 172,80" fill="none" />
+          <polyline points="140,154 156,154 156,200 172,200" fill="none" />
+          <polyline points="316,80 334,80 334,126 352,126" fill="none" />
+          <polyline points="316,200 334,200 334,154 352,154" fill="none" />
+          <line x1="488" y1="140" x2="520" y2="140" />
+        </g>
+        <g fontFamily="Geist Mono, monospace" fontSize="11" fontWeight="700" fill="#1B2820" textAnchor="middle">
+          <text x="80" y="134">OMNI QUERY</text>
+          <text x="80" y="152" fontSize="9" fill="#4C5A51">자연어 질문 · React</text>
+          <text x="244" y="76" fill="#F3EBDD">VECTOR SEARCH</text>
+          <text x="244" y="94" fontSize="9" fill="#A6C4B0">임베딩 유사 후보 탐색</text>
+          <text x="244" y="196">NEO4J ONTOLOGY</text>
+          <text x="244" y="214" fontSize="9" fill="#4C5A51">기능·업무·대상 관계</text>
+          <text x="420" y="134" fill="#F3EBDD">COMPARE VIEW</text>
+          <text x="420" y="152" fontSize="9" fill="#A6C4B0">공통·고유 업무 비교</text>
+          <text x="570" y="132" fill="#A6C4B0">DECISION</text>
+          <text x="570" y="152" fill="#F3EBDD" fontSize="11">재사용 · 협업</text>
+        </g>
+      </svg>
+    );
+  }
+
   if (id === 'secure-rag') {
     return (
       <svg viewBox="0 0 640 280" width="100%" height={height} role="img" aria-label="경량 LLM 하이브리드 RAG 아키텍처 다이어그램">

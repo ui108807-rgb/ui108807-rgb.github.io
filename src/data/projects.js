@@ -1,9 +1,69 @@
-export const filters = ['All', 'AX · Automation', 'Marketing · Data'];
+export const filters = ['All', 'AI · PM', 'AX · Automation', 'Marketing · Data'];
 
 export const projects = [
   {
-    id: 'secure-rag',
+    id: 'skt-agent-ontology',
     order: '01',
+    featured: true,
+    category: 'AI · PM',
+    track: 'AI 온톨로지 · PM 기획',
+    organization: 'SKT 1인 1 에이전트 온톨로지 프로젝트',
+    title: 'SKT 에이전트 온톨로지 맵 프로젝트',
+    role: 'PM (기획 · 요구사항 정의 · 온톨로지/서비스 흐름 설계 · WBS/Jira 관리)',
+    metricLabel: 'KEY SCOPE',
+    subtitle:
+      'SKT의 사내 ‘1인 1 에이전트’ 추진으로 늘어난 에이전트의 기능 중복을 파악하고, 재사용과 운영 의사결정을 지원하는 프로젝트입니다. 임베딩 유사도로 후보를 찾고, Neo4j에 저장된 기능·업무 관계를 조회해 에이전트 간 공통점과 차이를 보여줍니다.',
+    highlight:
+      '임베딩 유사도 후보 탐색 + Neo4j 온톨로지 관계 기반 비교·협업 요청 흐름 기획 및 PM 리딩',
+    tech: ['React', 'Spring Boot', 'LangGraph', 'PostgreSQL', 'Neo4j', 'Kubernetes'],
+    metrics: [
+      ['PM Lead', '기획·요구사항·온톨로지 총괄'],
+      ['Vector + Neo4j', '유사 후보 탐색 · 관계 비교'],
+    ],
+    diagramHeading: 'AGENT ONTOLOGY MAP FLOW',
+    diagramCaption: 'Omni Query → Embedding Search → Neo4j Relation Compare → Reuse & Collab',
+    chapters: [
+      {
+        index: '01',
+        title: '프로젝트 방향 및 기획 · 문제 정의와 핵심 기능 구체화',
+        body: 'SKT의 사내 ‘1인 1 에이전트’ 추진으로 에이전트 수가 빠르게 늘어나면서, 유사 에이전트를 발견한 뒤에도 실제 재사용 가능 여부와 운영 영향을 판단하기 어렵다는 현장의 문제를 정의했습니다. 이를 해결하기 위해 후보 검색·기능 비교·협업 요청을 핵심 기능으로 구체화했습니다.',
+        bullets: [
+          '유사 에이전트 발견 이후 재사용 여부와 운영 영향을 판단하기 어려운 의사결정 병목 정의',
+          '후보 검색 · 기능 비교 · 협업 요청으로 이어지는 핵심 서비스 기능 구조화',
+        ],
+      },
+      {
+        index: '02',
+        title: '요구사항 정의 및 개발 범위 조율 · 사용자 시나리오 기반 우선순위 관리',
+        body: '실무진과 경영진의 사용자 시나리오를 바탕으로 기능·비기능 요구사항 명세서를 작성하고, 프론트엔드(React)·백엔드(Spring Boot)·AI(LangGraph)·인프라(Kubernetes) 개발팀과 구현 범위 및 우선순위를 조율했습니다.',
+        bullets: [
+          '실무진(중복 탐색·비교·협업 요청) 및 경영진(현황 파악·운영 의사결정) 시나리오 기반 요구사항 명세서 작성',
+          '파트별 개발팀과의 협의를 통해 구현 범위와 스프린트 우선순위 조율',
+        ],
+      },
+      {
+        index: '03',
+        title: 'AI·프론트엔드 서비스 흐름 & 온톨로지 구조 설계',
+        body: 'AI 비서 Omni의 자연어 질문이 유사 후보 검색과 비교 근거 조회를 거쳐 후보 카드와 비교 화면으로 이어지는 서비스 흐름을 설계하고, 단계별 필요 정보와 사용자 후속 행동을 정의했습니다. 또한 공통 기능과 부서 고유 업무를 정밀하게 비교할 수 있도록 에이전트의 기능·업무·처리 대상 간 온톨로지 관계와 데이터 항목을 구조화했습니다.',
+        bullets: [
+          'Omni 자연어 질의 → 임베딩 유사 후보 검색 → Neo4j 비교 근거 조회 → 후보 카드·비교 화면 → 후속 행동 흐름 설계',
+          '에이전트의 기능·업무·처리 대상 간 온톨로지 관계를 구조화하고 공통 기능 vs 부서 고유 업무 비교 항목 정의',
+        ],
+      },
+      {
+        index: '04',
+        title: '일정 및 업무 관리 · WBS 수립 및 Jira 기반 진척 관리',
+        body: '전체 프로젝트 일정을 기준으로 WBS를 수립하고, Jira에서 파트별 이슈와 일정을 추적하며 프로젝트 진척과 리스크를 관리했습니다.',
+        bullets: [
+          'React · Spring Boot · LangGraph · PostgreSQL · Neo4j · Kubernetes 전 파트 통합 WBS 수립',
+          'Jira 이슈 및 일정 트래킹을 통한 마일스톤 기반 프로젝트 진척 관리',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'secure-rag',
+    order: '02',
     featured: true,
     category: 'AX · Automation',
     track: '자동화 및 AX 업무',
@@ -49,7 +109,7 @@ export const projects = [
   },
   {
     id: 'monthly-automation',
-    order: '02',
+    order: '03',
     featured: true,
     category: 'AX · Automation',
     track: '자동화 및 AX 업무',
@@ -96,7 +156,7 @@ export const projects = [
   },
   {
     id: 'gas-utm',
-    order: '03',
+    order: '04',
     featured: false,
     category: 'AX · Automation',
     track: '자동화 및 AX 업무',
@@ -142,7 +202,7 @@ export const projects = [
   },
   {
     id: 'geo-schema',
-    order: '04',
+    order: '05',
     featured: false,
     category: 'Marketing · Data',
     track: '마케팅 업무',
@@ -187,7 +247,7 @@ export const projects = [
   },
   {
     id: 'bigquery-cpa',
-    order: '05',
+    order: '06',
     featured: false,
     category: 'Marketing · Data',
     track: '마케팅 업무',
@@ -232,7 +292,7 @@ export const projects = [
   },
   {
     id: 'gtm-meta-pixel',
-    order: '06',
+    order: '07',
     featured: false,
     category: 'Marketing · Data',
     track: '마케팅 업무',

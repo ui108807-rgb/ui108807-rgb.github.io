@@ -53,7 +53,7 @@ export default function ProjectDetail() {
             <dd>{project.role}</dd>
           </div>
           <div>
-            <dt>KEY IMPACT</dt>
+            <dt>{project.metricLabel || 'KEY IMPACT'}</dt>
             <dd>{project.metrics[0]?.[0]}</dd>
           </div>
         </dl>
