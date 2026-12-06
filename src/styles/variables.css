@@ -1,0 +1,15 @@
+:root {
+  --bg: #ffffff;
+  --surface: #f5f6f3;
+  --surface-dark: #0a0a0a;
+  --ink: #0a0a0a;
+  --ink-inverse: #ffffff;
+  --muted: #545955;
+  --accent: #68f12b;
+  --accent-soft: #e6fcd9;
+  --border: #0a0a0a;
+  --border-soft: rgba(10, 10, 10, 0.16);
+  --font-display: 'Phudu', 'Pretendard Variable', 'Pretendard', sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+}
